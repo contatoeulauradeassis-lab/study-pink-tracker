@@ -1,0 +1,8 @@
+name = "study-pink-tracker"
+main = "worker.js"
+compatibility_date = "2026-11-26"
+
+[assets]
+directory = "./"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
